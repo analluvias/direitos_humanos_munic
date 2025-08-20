@@ -59,7 +59,7 @@ A análise dos dados revelou padrões importantes sobre a gestão de políticas 
 
 1.  **Distribuição Geográfica de Gestores Indígenas:** A presença de gestores que se autodeclaram indígenas está geograficamente concentrada, sendo encontrados apenas em municípios localizados nas regiões **Norte e Nordeste**.
 
-2.  **Escolaridade por Raça/Cor:** Gestores autodeclarados **indígenas apresentam a maior média de escolaridade** entre todos os grupos raciais, com scores numéricos entre **5,66** e **6,0** (equivalente a um perfil entre Superior Completo e Especialização).
+2.  **Escolaridade por Raça/Cor:** Gestores autodeclarados **indígenas apresentam a maior média de escolaridade** entre todos os grupos raciais, com exemplos de scores numéricos como **5,66** e **6,0** (equivalente a um perfil entre Superior Completo e Especialização).
 
 3.  **Engajamento por Raça/Cor:** Em **todas as faixas populacionais**, a média de tipos de ações realizadas (`contabiliza_tipo_acao`) foi consistentemente **maior sob a gestão de profissionais que se autodeclaram negros**.
 
